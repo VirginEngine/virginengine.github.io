@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "bun index.html",
+    "build": "bun build.ts"
+  },
+  "prettier": {
+    "printWidth": 108
+  }
+}
