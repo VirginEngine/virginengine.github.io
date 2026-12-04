@@ -19,28 +19,65 @@
         --color-zinc-950: oklch(14.1% 0.005 285.823);
       }
 
-      .game-box {
-        background-color: var(--color-zinc-700);
-        padding: 0.5rem 1rem;
+      h1 {
+        font-size: 1.5rem;
+        margin-left: 1rem;
+        margin-bottom: 3rem;
       }
 
-      a {
-        background-color: var(--color-zinc-900);
-        color: white;
-        padding: 0.25rem 0.5rem;
-        border-radius: 0.5rem;
-        text-decoration: none;
+      .games {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2rem;
+        margin-inline: 4rem;
+        margin-bottom: 4rem;
+      }
+
+      @scope (.games) {
+        a {
+          width: 12.5rem;
+          height: 12.5rem;
+          border-radius: 2.5rem;
+          text-align: center;
+          text-decoration: none;
+        }
+
+        img {
+          width: 12.5rem;
+          height: 12.5rem;
+          border-radius: 2.5rem;
+        }
+
+        a:hover {
+          p {
+            display: block;
+          }
+        }
+        p {
+          display: none;
+          font-size: 1rem;
+          height: 2rem;
+          padding-top: 0.25rem;
+          transform: translateY(-3rem);
+          align-self: center;
+          background-color: #000b;
+          color: white;
+          border-radius: 0 0 2.5rem 2.5rem;
+        }
       }
     </style>
   </head>
   <body style="background-color: black; color: white">
-    <div class="game-box">
-      <img src="" />
-      <a href="https://virginengine.github.io/takeover">Takeover RTS</a>
-    </div>
-    <div class="game-box">
-      <img src="" />
-      <a href="https://virginengine.github.io/bloons-tower-defence">Bloons TD</a>
-    </div>
+    <h1>VirginEngine Games</h1>
+    <section class="games">
+      <a href="https://virginengine.github.io/takeover">
+        <img alt="Takeover" src="./icons/takeover.png" />
+        <p>Takeover RTS</p>
+      </a>
+      <a href="https://virginengine.github.io/bloons-tower-defence">
+        <img alt="Bloons TD" src="./icons/bloons-tower-defence.png" />
+        <p>Bloons TD</p>
+      </a>
+    </section>
   </body>
 </html>
