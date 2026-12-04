@@ -4,6 +4,7 @@ import fs from "fs";
 await buildSite();
 
 await Bun.$`bun x virginengine@latest build games/takeover.virginengine dist/takeover.html`;
+await Bun.$`bun x virginengine@latest build games/bloons-tower-defence.virginengine dist/bloons-tower-defence.html`;
 
 async function buildSite() {
   const config: Bun.BuildConfig = {
@@ -86,5 +87,3 @@ function minifyHtmlSyntax(text: string) {
     .replace(/__SCRIPT_BLOCK_(\d+)__/g, (_, n) => scripts[n])
     .replace(/;\n<\/script|;<\/script|\n<\/script/, `</script`); // remove ';' if exists and '\n'
 }
-
-export {};
