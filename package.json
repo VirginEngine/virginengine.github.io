@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "dev": "bun index.html",
+    "dev": "bun dev.ts",
     "build": "bun build.ts"
   },
   "prettier": {

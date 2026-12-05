@@ -3,8 +3,9 @@ import fs from "fs";
 
 await buildSite();
 
-await Bun.$`bun x virginengine@latest build games/takeover.virginengine dist/takeover.html`;
-await Bun.$`bun x virginengine@latest build games/bloons-tower-defence.virginengine dist/bloons-tower-defence.html`;
+await Bun.$`bun x virginengine@0.27.0-dev.18 build games/takeover.virginengine dist/takeover.html`;
+await Bun.$`bun x virginengine@0.27.0-dev.18 build games/bloons-tower-defence.virginengine dist/bloons-tower-defence.html`;
+await Bun.$`bun x virginengine@0.27.0-dev.18 build games/cinder-march.virginengine dist/cinder-march.html`;
 
 async function buildSite() {
   const config: Bun.BuildConfig = {
@@ -13,6 +14,9 @@ async function buildSite() {
     minify: true,
     compile: false,
     target: `browser`,
+    naming: {
+      asset: `[hash].[ext]`,
+    },
     define: {
       "process.env.NODE_ENV": `"production"`,
     },
