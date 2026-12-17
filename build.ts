@@ -3,9 +3,10 @@ import fs from "fs";
 
 await buildSite();
 
-await Bun.$`bun x virginengine@0.28.0-dev.12 build games/takeover.virginengine dist/takeover.html`;
-await Bun.$`bun x virginengine@0.28.0-dev.12 build games/bloons-tower-defence.virginengine dist/bloons-tower-defence.html`;
-await Bun.$`bun x virginengine@0.28.0-dev.12 build games/cinder-march.virginengine dist/cinder-march.html`;
+await Bun.$`bun x virginengine@0.28.0-dev.13 build games/takeover.virginengine dist/takeover.html`;
+await Bun.$`bun x virginengine@0.28.0-dev.13 build games/bloons-tower-defence.virginengine dist/bloons-tower-defence.html`;
+await Bun.$`bun x virginengine@0.28.0-dev.13 build games/cinder-march.virginengine dist/cinder-march.html`;
+await Bun.$`bun x virginengine@0.28.0-dev.13 build games/skyfire.virginengine dist/skyfire.html`;
 
 async function buildSite() {
   const config: Bun.BuildConfig = {
