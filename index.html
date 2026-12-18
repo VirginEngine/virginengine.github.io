@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>VirginEngine games</title>
     <style>
-      :root {
+      /* :root {
         --color-zinc-50: oklch(98.5% 0 none);
         --color-zinc-100: oklch(96.7% 0.001 286.375);
         --color-zinc-200: oklch(92% 0.004 286.32);
@@ -17,12 +17,22 @@
         --color-zinc-800: oklch(27.4% 0.006 286.033);
         --color-zinc-900: oklch(21% 0.006 285.885);
         --color-zinc-950: oklch(14.1% 0.005 285.823);
+      } */
+
+      body {
+        margin: 1rem 1rem 2rem 1rem;
+        font-size: 1rem;
       }
 
       h1 {
         font-size: 1.5rem;
         margin-left: 1rem;
         margin-bottom: 3rem;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
       }
 
       .games {
@@ -39,7 +49,6 @@
           height: 12.5rem;
           border-radius: 2.5rem;
           text-align: center;
-          text-decoration: none;
         }
 
         img {
@@ -61,15 +70,30 @@
           transform: translateY(-3rem);
           align-self: center;
           background-color: #000b;
-          color: white;
           border-radius: 0 0 2.5rem 2.5rem;
         }
       }
+
+      @scope (footer) {
+        a {
+          color: green;
+        }
+        a:hover {
+          color: pink;
+        }
+      }
     </style>
+
+    <script type="module">
+      // Disable Context Menu
+      window.addEventListener(`contextmenu`, (e) => {
+        e.preventDefault();
+      });
+    </script>
   </head>
   <body style="background-color: black; color: white">
     <h1>VirginEngine Games</h1>
-    <section class="games">
+    <main class="games">
       <a href="./takeover">
         <img alt="Takeover" src="./icons/takeover.png" />
         <p>Takeover RTS</p>
@@ -86,6 +110,7 @@
         <img alt="Bloons TD" src="./icons/skyfire.png" />
         <p>Skyfire</p>
       </a>
-    </section>
+    </main>
+    <footer>Games made with <a href="https://kubashh.github.io/VirginEngine">VirginEngine</a></footer>
   </body>
 </html>
